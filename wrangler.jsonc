@@ -1,0 +1,8 @@
+{
+  "name": "turnstile-token-checks-lab",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "vars": { "SITEKEY": "set-when-deploying", "LAB_KEY": "set-when-deploying" },
+  "d1_databases": [{ "binding": "DB", "database_name": "turnstile-token-checks-lab", "database_id": "local" }]
+}
