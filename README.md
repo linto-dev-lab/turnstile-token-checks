@@ -57,6 +57,25 @@ Run 1 left two gaps: every call came from one location, and the reason for a ref
 2. G and H count only if the reported locations are at least three different ones outside Japan.
 3. If F leaves a token with no row again, the recorded reason is reported. If it does not happen again, the cause of the two cases in run 1 stays unknown.
 
+## Results of run 2 (2026-12-30, Japan time)
+
+All 40 tokens were issued and the run finished. Raw output: [`results/run-2/raw.json`](results/run-2/raw.json). The four objects ran in DEN, ORD, MAD and BNE, so criterion 2 of run 2 is met.
+
+| Part | Result |
+| --- | --- |
+| F. Form, Siteverify only | 1 row for 6 tokens, 0 rows for 4 tokens |
+| F. Form, with the token hash | 1 row for 9 tokens, 0 rows for 1 token |
+| G. Same moment, four regions | 9 tokens passed once out of 12 calls. 1 token passed 9 times out of 12 (3 each from ORD, MAD and BNE) |
+| H. Later, four regions | For all 10 tokens, none of the 24 repeats passed (240 repeats in total) |
+
+- Multiple passes happened for one token, not two. By the criterion set before the run, this experiment alone does **not** support the general claim "a token can pass more than once". The [documentation](https://developers.cloudflare.com/turnstile/get-started/server-side-validation/) does say that concurrent validations may all succeed.
+- The token that passed 9 times was the first one of part G. Whether that matters was not tested.
+- Every refusal in F was `timeout-or-duplicate` from Siteverify. For the 5 tokens with no row, all 20 calls got that answer and none got a success. Why no call got the success is unknown. The two cases in run 1 look the same, but their reason was not recorded.
+- No token left more than one row in either backend, in either run. The runs therefore do not show the token hash preventing a duplicate; Siteverify had already refused the other posts.
+- 20 simultaneous posts are not a double click. These runs say nothing about how often a real visitor would be refused.
+
+The Worker, the database and the widget were deleted after run 2.
+
 ## Limits
 
 - One browser, one location, one day, one account. The Worker makes the calls from one Cloudflare location. Calls spread over several locations may differ.
