@@ -32,11 +32,9 @@ const token = (action) => new Promise((resolve, reject) => {
 	});
 });
 const plan = [
-	...Array.from({ length: 10 }, (_, trial) => ({ part: "burst", trial })),
-	...Array.from({ length: 10 }, (_, trial) => ({ part: "later", trial })),
-	...Array.from({ length: 5 }, (_, trial) => ({ part: "retry", trial })),
-	{ part: "wrong", trial: 0, action: "contact" },
-	...Array.from({ length: 10 }, (_, i) => ({ part: "form", trial: i >> 1, guarded: i % 2 === 1 })),
+	...Array.from({ length: 20 }, (_, i) => ({ part: "form", trial: i >> 1, guarded: i % 2 === 1 })),
+	...Array.from({ length: 10 }, (_, trial) => ({ part: "everywhere", trial })),
+	...Array.from({ length: 10 }, (_, trial) => ({ part: "laterElsewhere", trial })),
 ];
 async function one(step, value) {
 	if (step.part !== "form") {
@@ -46,22 +44,24 @@ async function one(step, value) {
 	}
 	const group = run + "/" + step.trial + "/" + (step.guarded ? "guarded" : "plain");
 	const responses = await Promise.all(Array.from({ length: 20 }, () => post("apply", { token: value, group, guarded: step.guarded })));
-	const statuses = responses.map((response) => response.status);
-	const counted = await post("count", { run, trial: step.trial, group, guarded: step.guarded, statuses });
+	const details = await Promise.all(responses.map(async (response) => ({ http: response.status, ...(await response.json()) })));
+	const counted = await post("count", { run, trial: step.trial, group, guarded: step.guarded, responses: details });
 	if (!counted.ok) throw new Error("count " + counted.status);
 }
 document.getElementById("start").onclick = async (event) => {
 	event.target.disabled = true;
 	const pending = [];
 	try {
+		now.textContent = "離れた地域の準備をしています";
+		if (!(await post("regions", { run, trial: 0 })).ok) throw new Error("regions");
 		for (const [index, step] of plan.entries()) {
 			now.textContent = (index + 1) + " / " + plan.length;
 			const work = one(step, await token(step.action ?? "apply"));
 			pending.push(work);
 			// Only the parts that mostly wait may overlap.
-			if (step.part !== "later" && step.part !== "retry") await work;
+			if (step.part !== "laterElsewhere") await work;
 		}
-		now.textContent = "記録を待っています（最長 20 秒）";
+		now.textContent = "記録を待っています（最長 15 秒）";
 		await Promise.all(pending);
 		now.textContent = "終わりました。タブを閉じてよいです。";
 	} catch (error) {

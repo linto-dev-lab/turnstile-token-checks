@@ -4,5 +4,7 @@
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "vars": { "SITEKEY": "set-when-deploying", "LAB_KEY": "set-when-deploying" },
-  "d1_databases": [{ "binding": "DB", "database_name": "turnstile-token-checks-lab", "database_id": "local" }]
+  "d1_databases": [{ "binding": "DB", "database_name": "turnstile-token-checks-lab", "database_id": "local" }],
+  "durable_objects": { "bindings": [{ "name": "CALLER", "class_name": "Caller" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Caller"] }]
 }

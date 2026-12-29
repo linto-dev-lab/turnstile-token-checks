@@ -43,6 +43,20 @@ All 36 tokens were issued and the run finished. Raw output: [`results/run-1/raw.
 - By criterion 3, the guarded backend is **not** shown to be correct: one token left no row. For two of the ten tokens in D, all 20 posts were refused with 403. The reason was not recorded, so the cause is unknown. This is a gap in the experiment.
 - Every Siteverify call with a recorded location left from one Cloudflare location (NRT).
 
+## Run 2: questions and criteria (added after run 1, before run 2)
+
+Run 1 left two gaps: every call came from one location, and the reason for a refusal in part D was not recorded. Run 2 uses the same widget and the same Worker. Durable Objects with [location hints](https://developers.cloudflare.com/durable-objects/reference/data-location/#provide-a-location-hint) call Siteverify from four other regions. Each object reports the location its calls really leave from.
+
+| Part | What is sent | Tokens | What is counted |
+| --- | --- | --- | --- |
+| F. Form, with reasons | Same as D, and the reason for every refusal | 10 each | Rows, and refusals by reason |
+| G. Same moment, four regions | One token, 3 calls from each of four regions, started at the same clock time | 10 | Calls that return `success: true` |
+| H. Later, four regions | First success from the Worker, then one call from each region about 0.2, 0.7, 1.2, 2.2, 5.2 and 10.2 seconds after it (the real delay is recorded) | 10 | Repeats that pass, per region and delay |
+
+1. Criteria 1, 2, 4 and 5 stay. Runs 1 and 2 are reported separately and both stay in this repository.
+2. G and H count only if the reported locations are at least three different ones outside Japan.
+3. If F leaves a token with no row again, the recorded reason is reported. If it does not happen again, the cause of the two cases in run 1 stays unknown.
+
 ## Limits
 
 - One browser, one location, one day, one account. The Worker makes the calls from one Cloudflare location. Calls spread over several locations may differ.

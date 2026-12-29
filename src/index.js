@@ -1,3 +1,4 @@
+import { DurableObject } from "cloudflare:workers";
 import { page } from "./page.js";
 
 const SITEVERIFY = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
@@ -27,7 +28,62 @@ async function sha256(text) {
 	return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
 }
 
+const REGIONS = ["wnam", "enam", "weur", "oc"];
+const inRegion = (env, region) => env.CALLER.get(env.CALLER.idFromName(region), { locationHint: region });
+
+// Calls Siteverify from the region the object was created in.
+export class Caller extends DurableObject {
+	async colo() {
+		const trace = await (await fetch("https://www.cloudflare.com/cdn-cgi/trace")).text();
+		return trace.match(/colo=(\w+)/)?.[1];
+	}
+	// One call per entry in `times`, each at that clock time.
+	async verifyAt(token, times) {
+		return Promise.all(
+			times.map(async (time) => {
+				await sleep(Math.max(0, time - Date.now()));
+				const sentAt = Date.now();
+				const { at, success, errors } = await siteverify(this.env, token);
+				return { sentAt, at, success, errors };
+			}),
+		);
+	}
+}
+
 const PARTS = {
+	// Creates the four objects and records where they run.
+	async regions(env) {
+		return Promise.all(REGIONS.map(async (region) => ({ region, colo: await inRegion(env, region).colo() })));
+	},
+	// G. Three calls from each region at the same clock time.
+	async everywhere(env, token) {
+		const time = Date.now() + 1000;
+		return Promise.all(
+			REGIONS.map(async (region) => ({
+				region,
+				calls: await inRegion(env, region).verifyAt(token, [time, time, time]),
+			})),
+		);
+	},
+	// H. First success here, then repeats from each region.
+	async laterElsewhere(env, token) {
+		// The token is sent ahead, so the zero-second repeat really leaves at that time.
+		const base = Date.now() + 1000;
+		const delays = [0, 500, 1000, 2000, 5000, 10000];
+		const waiting = REGIONS.map((region) =>
+			inRegion(env, region).verifyAt(token, delays.map((delay) => base + 300 + delay)),
+		);
+		await sleep(Math.max(0, base - Date.now()));
+		const first = await siteverify(env, token);
+		return {
+			base,
+			first,
+			repeats: (await Promise.all(waiting)).map((calls, i) => ({
+				region: REGIONS[i],
+				calls: calls.map((call, j) => ({ ...call, planned: delays[j], afterFirst: call.sentAt - first.at })),
+			})),
+		};
+	},
 	// A. Twenty calls with one token, started together.
 	async burst(env, token) {
 		return Promise.all(Array.from({ length: 20 }, () => siteverify(env, token)));
@@ -63,17 +119,19 @@ const PARTS = {
 };
 
 // D. The form backend. `guarded` also records the token hash with the application.
-async function apply(env, { token, group, guarded }) {
+async function apply(env, { token, group, guarded }, colo) {
 	const result = await siteverify(env, token);
 	// Cloudflare's public testing keys return no action and a fixed hostname. A real secret never sets testingKey.
 	const fromThisForm = result.testingKey || (result.action === "apply" && result.hostnameMatches);
 	if (!result.success || !fromThisForm) {
-		return Response.json({ accepted: false, reason: "siteverify", errors: result.errors }, { status: 403 });
+		const { at, status, success, errors, action, hostnameMatches } = result;
+		const reason = success ? "wrong form" : "siteverify";
+		return Response.json({ accepted: false, reason, at, status, success, errors, action, hostnameMatches, colo }, { status: 403 });
 	}
 	const insert = env.DB.prepare("INSERT INTO applications (grp, email) VALUES (?, ?)").bind(group, "a@example.com");
 	if (!guarded) {
 		await insert.run();
-		return Response.json({ accepted: true });
+		return Response.json({ accepted: true, at: result.at, colo });
 	}
 	try {
 		// A D1 batch is one transaction. If the hash is already there, neither row is written.
@@ -84,7 +142,7 @@ async function apply(env, { token, group, guarded }) {
 			),
 			insert,
 		]);
-		return Response.json({ accepted: true });
+		return Response.json({ accepted: true, at: result.at, colo });
 	} catch (error) {
 		if (!String(error).includes("UNIQUE")) throw error;
 		return Response.json({ accepted: false, reason: "used" }, { status: 409 });
@@ -104,7 +162,7 @@ export default {
 		if (request.method !== "POST") return new Response("Not found", { status: 404 });
 		const body = await request.json();
 
-		if (path === "apply") return apply(env, body);
+		if (path === "apply") return apply(env, body, request.cf?.colo);
 
 		const save = (part, value) =>
 			env.DB.prepare("INSERT INTO results (run, part, trial, body) VALUES (?, ?, ?, ?)")
@@ -112,7 +170,7 @@ export default {
 				.run();
 		if (path === "count") {
 			const row = await env.DB.prepare("SELECT count(*) AS n FROM applications WHERE grp = ?").bind(body.group).first();
-			await save(body.guarded ? "form-guarded" : "form-siteverify-only", { rows: row.n, statuses: body.statuses });
+			await save(body.guarded ? "form-guarded" : "form-siteverify-only", { rows: row.n, responses: body.responses });
 			return Response.json(row);
 		}
 		if (Object.hasOwn(PARTS, path)) {
