@@ -78,7 +78,7 @@ The Worker, the database and the widget were deleted after run 2.
 
 ## Limits
 
-- One browser, one location, one day, one account. The Worker makes the calls from one Cloudflare location. Calls spread over several locations may differ.
+- One browser, one place, one day, one account. In run 1 every call left from one Cloudflare location. Run 2 used four, and only for parts G and H.
 - This is not a measurement of how well Turnstile tells people from bots.
 
 ## Run
