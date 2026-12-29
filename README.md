@@ -26,6 +26,23 @@ The Worker calls Siteverify. Tokens are not stored or published.
 4. No speed is measured or claimed.
 5. If the run stops partway, it is discarded and repeated from an empty database.
 
+## Results of run 1 (2026-12-30, Japan time)
+
+All 36 tokens were issued and the run finished. Raw output: [`results/run-1/raw.json`](results/run-1/raw.json).
+
+| Part | Result |
+| --- | --- |
+| A. Same moment | For all 10 tokens, 1 of 20 calls passed and 19 returned `timeout-or-duplicate` |
+| B. Later | For all 10 tokens, no repeat passed, from 0.5 to 20 seconds after the first success |
+| C. Retry | For all 5 tokens, the same `idempotency_key` passed again after 6 seconds, and a new key was rejected |
+| D. Form, Siteverify only | 1, 1, 1, 1 and 0 rows |
+| D. Form, with the token hash | 1, 1, 1, 0 and 1 rows |
+| E. Wrong token | No token: `missing-input-response`. Made-up token: `invalid-input-response`. Token from the `contact` widget: `success: true` with `action: "contact"` |
+
+- By criterion 2, "a token can pass more than once" is **not** supported by this run. No token passed twice.
+- By criterion 3, the guarded backend is **not** shown to be correct: one token left no row. For two of the ten tokens in D, all 20 posts were refused with 403. The reason was not recorded, so the cause is unknown. This is a gap in the experiment.
+- Every Siteverify call with a recorded location left from one Cloudflare location (NRT).
+
 ## Limits
 
 - One browser, one location, one day, one account. The Worker makes the calls from one Cloudflare location. Calls spread over several locations may differ.

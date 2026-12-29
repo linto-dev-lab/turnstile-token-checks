@@ -1,0 +1,3746 @@
+[
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "burst",
+  "trial": 0,
+  "body": {
+   "colo": "NRT",
+   "value": [
+    {
+     "at": 1798566054098,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054099,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054099,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054120,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054100,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054098,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054148,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054169,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054155,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054181,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054162,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054176,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054199,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054209,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054217,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054229,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054236,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054244,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054249,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566054265,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "burst",
+  "trial": 1,
+  "body": {
+   "colo": "NRT",
+   "value": [
+    {
+     "at": 1798566056525,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056468,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056485,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056514,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056503,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056480,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056540,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056549,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056561,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056565,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056574,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056590,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056607,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056599,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056626,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056616,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056636,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056645,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056651,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566056687,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "burst",
+  "trial": 2,
+  "body": {
+   "colo": "NRT",
+   "value": [
+    {
+     "at": 1798566058577,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058585,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058554,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058562,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058546,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058569,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058610,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058622,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058655,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058700,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058692,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058689,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058706,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058713,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058736,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058747,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058752,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058762,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058789,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566058796,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "burst",
+  "trial": 3,
+  "body": {
+   "colo": "NRT",
+   "value": [
+    {
+     "at": 1798566060505,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060534,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060518,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060530,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060512,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060523,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060566,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060559,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060586,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060593,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060606,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060616,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060623,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060629,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060643,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060656,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060670,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060690,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060715,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566060709,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "burst",
+  "trial": 4,
+  "body": {
+   "colo": "NRT",
+   "value": [
+    {
+     "at": 1798566062967,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566062948,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566062972,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566062939,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566062964,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566062932,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063011,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063019,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063035,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063043,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063052,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063062,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063086,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063094,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063110,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063116,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063129,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063144,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063138,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566063160,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "burst",
+  "trial": 5,
+  "body": {
+   "colo": "NRT",
+   "value": [
+    {
+     "at": 1798566065011,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065012,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566064980,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065003,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065018,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566064988,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065039,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065053,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065090,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065077,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065092,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065100,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065121,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065111,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065131,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065141,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065150,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065195,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065204,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566065239,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "burst",
+  "trial": 6,
+  "body": {
+   "colo": "NRT",
+   "value": [
+    {
+     "at": 1798566067348,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067338,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067381,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067363,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067371,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067388,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067406,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067414,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067434,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067461,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067445,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067502,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067525,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067519,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067535,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067561,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067596,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067627,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067641,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566067634,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "burst",
+  "trial": 7,
+  "body": {
+   "colo": "NRT",
+   "value": [
+    {
+     "at": 1798566069813,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069817,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069795,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069800,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069818,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069806,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069844,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069855,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069909,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069915,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069939,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069944,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069951,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069933,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069975,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069968,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069995,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566069990,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566070022,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566070026,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "burst",
+  "trial": 8,
+  "body": {
+   "colo": "NRT",
+   "value": [
+    {
+     "at": 1798566071945,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566071919,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566071933,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566071939,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566071944,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566071926,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566071967,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566071976,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566071985,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566072005,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566071999,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566072011,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566072020,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566072026,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566072041,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566072034,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566072048,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566072058,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566072064,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566072082,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "burst",
+  "trial": 9,
+  "body": {
+   "colo": "NRT",
+   "value": [
+    {
+     "at": 1798566073831,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073818,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073828,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073808,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073814,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073824,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073852,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073860,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073892,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073903,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073898,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073908,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073921,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073925,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073936,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073941,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073958,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073963,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073953,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    {
+     "at": 1798566073984,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "later",
+  "trial": 0,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566076334,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "repeats": [
+     {
+      "delay": 500,
+      "at": 1798566076861,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 1000,
+      "at": 1798566077361,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 2000,
+      "at": 1798566078362,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 5000,
+      "at": 1798566081366,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 10000,
+      "at": 1798566086362,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 20000,
+      "at": 1798566096363,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "later",
+  "trial": 1,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566078196,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "repeats": [
+     {
+      "delay": 500,
+      "at": 1798566078727,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 1000,
+      "at": 1798566079224,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 2000,
+      "at": 1798566080224,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 5000,
+      "at": 1798566083225,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 10000,
+      "at": 1798566088225,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 20000,
+      "at": 1798566098224,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "later",
+  "trial": 2,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566080195,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "repeats": [
+     {
+      "delay": 500,
+      "at": 1798566080726,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 1000,
+      "at": 1798566081223,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 2000,
+      "at": 1798566082223,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 5000,
+      "at": 1798566085230,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 10000,
+      "at": 1798566090232,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 20000,
+      "at": 1798566100225,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "later",
+  "trial": 3,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566082180,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "repeats": [
+     {
+      "delay": 500,
+      "at": 1798566082713,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 1000,
+      "at": 1798566083209,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 2000,
+      "at": 1798566084214,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 5000,
+      "at": 1798566087210,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 10000,
+      "at": 1798566092208,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 20000,
+      "at": 1798566102208,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "later",
+  "trial": 4,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566083963,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "repeats": [
+     {
+      "delay": 500,
+      "at": 1798566084492,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 1000,
+      "at": 1798566084993,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 2000,
+      "at": 1798566085992,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 5000,
+      "at": 1798566088990,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 10000,
+      "at": 1798566093992,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 20000,
+      "at": 1798566103993,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "later",
+  "trial": 5,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566086504,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "repeats": [
+     {
+      "delay": 500,
+      "at": 1798566087041,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 1000,
+      "at": 1798566087533,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 2000,
+      "at": 1798566088531,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 5000,
+      "at": 1798566091532,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 10000,
+      "at": 1798566096531,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 20000,
+      "at": 1798566106534,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "wrong",
+  "trial": 0,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "missing": {
+     "at": 1798566107634,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "missing-input-response"
+     ],
+     "hostnameMatches": false,
+     "testingKey": false
+    },
+    "madeUp": {
+     "at": 1798566107640,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "invalid-input-response"
+     ],
+     "hostnameMatches": false,
+     "testingKey": false
+    },
+    "otherForm": {
+     "at": 1798566107683,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "contact",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "later",
+  "trial": 6,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566088366,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "repeats": [
+     {
+      "delay": 500,
+      "at": 1798566088895,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 1000,
+      "at": 1798566089396,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 2000,
+      "at": 1798566090394,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 5000,
+      "at": 1798566093393,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 10000,
+      "at": 1798566098394,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 20000,
+      "at": 1798566108401,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "retry",
+  "trial": 0,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566096843,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "sameKey": {
+     "at": 1798566102886,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "newKey": {
+     "at": 1798566108913,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "later",
+  "trial": 7,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566090241,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "repeats": [
+     {
+      "delay": 500,
+      "at": 1798566090779,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 1000,
+      "at": 1798566091267,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 2000,
+      "at": 1798566092269,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 5000,
+      "at": 1798566095269,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 10000,
+      "at": 1798566100269,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 20000,
+      "at": 1798566110412,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "form-siteverify-only",
+  "trial": 0,
+  "body": {
+   "rows": 1,
+   "statuses": [
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    200,
+    403,
+    403,
+    403,
+    403
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "retry",
+  "trial": 1,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566099032,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "sameKey": {
+     "at": 1798566105081,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "newKey": {
+     "at": 1798566111108,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "later",
+  "trial": 8,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566092304,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "repeats": [
+     {
+      "delay": 500,
+      "at": 1798566092838,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 1000,
+      "at": 1798566093332,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 2000,
+      "at": 1798566094331,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 5000,
+      "at": 1798566097333,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 10000,
+      "at": 1798566102341,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 20000,
+      "at": 1798566112333,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "retry",
+  "trial": 2,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566100981,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "sameKey": {
+     "at": 1798566107023,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "newKey": {
+     "at": 1798566113051,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "form-guarded",
+  "trial": 0,
+  "body": {
+   "rows": 1,
+   "statuses": [
+    200,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "later",
+  "trial": 9,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566094311,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "repeats": [
+     {
+      "delay": 500,
+      "at": 1798566094838,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 1000,
+      "at": 1798566095341,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 2000,
+      "at": 1798566096338,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 5000,
+      "at": 1798566099339,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 10000,
+      "at": 1798566104339,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     },
+     {
+      "delay": 20000,
+      "at": 1798566114337,
+      "status": 200,
+      "success": false,
+      "errors": [
+       "timeout-or-duplicate"
+      ],
+      "action": "apply",
+      "hostnameMatches": true,
+      "testingKey": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "retry",
+  "trial": 3,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566103191,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "sameKey": {
+     "at": 1798566109234,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "newKey": {
+     "at": 1798566115261,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "form-siteverify-only",
+  "trial": 1,
+  "body": {
+   "rows": 1,
+   "statuses": [
+    200,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "retry",
+  "trial": 4,
+  "body": {
+   "colo": "NRT",
+   "value": {
+    "first": {
+     "at": 1798566105305,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "sameKey": {
+     "at": 1798566111348,
+     "status": 200,
+     "success": true,
+     "errors": [],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    },
+    "newKey": {
+     "at": 1798566117373,
+     "status": 200,
+     "success": false,
+     "errors": [
+      "timeout-or-duplicate"
+     ],
+     "action": "apply",
+     "hostnameMatches": true,
+     "testingKey": false
+    }
+   }
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "form-guarded",
+  "trial": 1,
+  "body": {
+   "rows": 1,
+   "statuses": [
+    200,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "form-siteverify-only",
+  "trial": 2,
+  "body": {
+   "rows": 1,
+   "statuses": [
+    403,
+    403,
+    403,
+    200,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "form-guarded",
+  "trial": 2,
+  "body": {
+   "rows": 1,
+   "statuses": [
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    200,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "form-siteverify-only",
+  "trial": 3,
+  "body": {
+   "rows": 1,
+   "statuses": [
+    200,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "form-guarded",
+  "trial": 3,
+  "body": {
+   "rows": 0,
+   "statuses": [
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "form-siteverify-only",
+  "trial": 4,
+  "body": {
+   "rows": 0,
+   "statuses": [
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403
+   ]
+  }
+ },
+ {
+  "run": "2026-12-29T17:40:48.218Z",
+  "part": "form-guarded",
+  "trial": 4,
+  "body": {
+   "rows": 1,
+   "statuses": [
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    200,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403,
+    403
+   ]
+  }
+ }
+]
